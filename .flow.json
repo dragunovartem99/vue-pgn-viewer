@@ -2,15 +2,16 @@
 	"session": "vue-pgn-viewer",
 	"windows": [
 		{
+			"name": "node",
+			"command": "npm run dev -- --host"
+		},
+		{
 			"name": "nvim",
 			"command": "nvim ."
 		},
 		{
-			"name": "bash"
-		},
-		{
-			"name": "node",
-			"command": "npm run dev -- --host"
+			"name": "pi",
+			"command": "pi"
 		}
 	]
 }
